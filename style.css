@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#clock {
+    font-size: 5rem;
+    color: #00ffff;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 255, 255, 0.4);
+    letter-spacing: 4px;
+}
